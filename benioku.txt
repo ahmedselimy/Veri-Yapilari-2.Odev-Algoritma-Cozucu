@@ -1,0 +1,3 @@
+Program mingw32-make komutu ile derlenip calistirilabilir.
+Data.txt dosyasi makefile ile ayni klasorde olmalidir.
+Mesaj ekrana yazildiktan sonra herhangi bir tusa basinca program kapanir.
