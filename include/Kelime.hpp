@@ -4,7 +4,7 @@
 * @course 1. Ogretim B Grubu
 * @assignment 2. Odev
 * @date 6.12.2026
-* @author Ahmed Selim Yilmaz
+* @author Ahmed Selim Yilmaz - ahmed.yilmaz3@ogr.sakarya.edu.tr
 */
 
 #ifndef KELIME_HPP
